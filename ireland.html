@@ -11,6 +11,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,800;1,6..12,600&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
+<style>
+.guide-panel { border-bottom: 1px solid #bccbd6; padding: .65rem 0; }
+.guide-panel summary { cursor: pointer; padding: .5rem 0; font-weight: 700; }
+.guide-panel > summary { font-size: 1.15em; }
+.guide-panel[open] > summary { margin-bottom: .5rem; }
+.guide-panel summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.guide-panel + .btn { margin-top: 1.25rem; }
+#germany-faq { scroll-margin-top: 7rem; }
+</style>
 </head>
 <body>
 
@@ -35,11 +44,12 @@
 <main>
 <section class="page-header"><div class="container">
 <h1>Why study in Ireland?</h1>
-<p>Ireland offers a well-established higher education system that combines academic learning, research, innovation and industry-oriented education. As an English-speaking European destination, Ireland is an attractive option for Indian students seeking international academic exposure, practical learning and professional development.</p>
-<p>Its academic strengths across technology, business, engineering, life sciences and healthcare, combined with a multicultural student environment and connections with international industries, make Ireland a relevant destination for undergraduate and postgraduate education.</p>
+<details class="guide-panel"><summary>Overview</summary><p>Ireland offers a well-established higher education system that combines academic learning, research, innovation and industry-oriented education. As an English-speaking European destination, Ireland is an attractive option for Indian students seeking international academic exposure, practical learning and professional development.</p>
+<p>Its academic strengths across technology, business, engineering, life sciences and healthcare, combined with a multicultural student environment and connections with international industries, make Ireland a relevant destination for undergraduate and postgraduate education.</p></details>
 </div></section>
 <section><article class="container" style="max-width:78ch">
-<h2>Academic Reputation and Programme Strengths</h2>
+
+<details class="guide-panel"><summary>Academic Reputation and Programme Strengths</summary>
 <p>Ireland’s higher education system comprises universities, technological universities, institutes of technology and independent colleges. These institutions offer undergraduate, postgraduate and doctoral programmes across a range of academic and professional disciplines.</p>
 <p>Ireland has established academic strengths in areas such as:</p>
 <ul>
@@ -52,7 +62,8 @@
 </ul>
 <p>Irish higher education places emphasis on academic knowledge, critical thinking, independent learning and the practical application of skills. Depending on the programme, students may engage in coursework, research projects, group assignments, presentations and industry-related learning activities.</p>
 <p>Students should assess the recognition, accreditation, curriculum and academic requirements of their chosen programme in relation to their educational background and long-term professional objectives.</p>
-<h2>Research and Innovation Opportunities</h2>
+</details>
+<details class="guide-panel"><summary>Research and Innovation Opportunities</summary>
 <p>Ireland has an established research and innovation environment supported by higher education institutions, technology companies, research organisations and industry partnerships.</p>
 <p>Universities contribute to research and development across disciplines such as software engineering, biotechnology, healthcare, engineering and information technology. Collaboration between academic institutions and industry can support the practical application of research and the development of innovative solutions.</p>
 <p>Depending on the institution and programme, students may have opportunities to participate in:</p>
@@ -66,19 +77,22 @@
 </ul>
 <p>This research environment is particularly relevant for Indian students interested in postgraduate education, technical specialisation and doctoral studies.</p>
 <p>Access to research facilities, funding and industry collaborations depends on the institution, programme structure, academic qualifications and availability of opportunities.</p>
-<h2>International Student Community</h2>
+</details>
+<details class="guide-panel"><summary>International Student Community</summary>
 <p>Ireland offers a multicultural academic environment where students can interact with individuals from different countries, cultures and educational backgrounds.</p>
 <p>Higher education institutions provide opportunities for international students to participate in academic communities, student societies, cultural activities, sporting events and social initiatives.</p>
 <p>International student offices, orientation programmes, mentoring services and peer-support networks can help students adjust to their new academic and social environment.</p>
 <p>For Indian students, studying in Ireland provides an opportunity to develop cross-cultural communication skills, build international networks and experience different academic and professional perspectives.</p>
 <p>The size and diversity of international student communities, as well as the availability of support networks, vary across institutions and locations.</p>
-<h2>English-Taught Programme Availability</h2>
+</details>
+<details class="guide-panel"><summary>English-Taught Programme Availability</summary>
 <p>English is the main language of instruction across most higher education programmes in Ireland. This makes Ireland particularly relevant for Indian students who wish to pursue European higher education in an English-speaking academic environment.</p>
 <p>English-taught programmes are available at undergraduate, postgraduate and doctoral levels across disciplines such as engineering, computer science, business, finance, biotechnology and healthcare.</p>
 <p>Studying in an English-speaking environment can support classroom participation, academic communication, everyday interactions and cultural integration.</p>
 <p>However, international students must meet the English-language proficiency requirements specified by their chosen institution and programme. Accepted language qualifications, minimum scores and exemption criteria may vary.</p>
 <p>Students should verify programme-specific academic and English-language requirements before applying.</p>
-<h2>Career-Relevant Industries</h2>
+</details>
+<details class="guide-panel"><summary>Career-Relevant Industries</summary>
 <p>Ireland’s industrial and business environment includes multinational corporations, established domestic enterprises, technology companies and research-driven organisations.</p>
 <p>Key industry sectors relevant to higher education include:</p>
 <ul>
@@ -93,7 +107,8 @@
 <p>Depending on the institution and programme, students may have opportunities to gain practical exposure through internships, work placements, industry-related assignments, research collaborations and professional development activities.</p>
 <p>These opportunities can complement academic learning and help students understand industry practices and professional expectations. However, the presence of multinational employers does not guarantee internships, placements or graduate employment.</p>
 <p>Career opportunities depend on individual qualifications, relevant skills, professional experience, employer requirements and prevailing labour market conditions.</p>
-<h2>Student Support and Campus Facilities</h2>
+</details>
+<details class="guide-panel"><summary>Student Support and Campus Facilities</summary>
 <p>Irish universities and colleges offer a range of academic, administrative and student welfare services designed to support students throughout their educational experience.</p>
 <p>Facilities and services may include:</p>
 <ul>
@@ -111,13 +126,15 @@
 </ul>
 <p>These services can help international students manage academic responsibilities, develop professional skills and adjust to life in Ireland.</p>
 <p>The availability, accessibility and scope of campus facilities and student support services vary by institution. Students should review the services offered by their chosen university or college before accepting an admission offer.</p>
-<h2>Cultural and Lifestyle Considerations</h2>
+</details>
+<details class="guide-panel"><summary>Cultural and Lifestyle Considerations</summary>
 <p>Studying in Ireland provides Indian students with an opportunity to experience European culture within an English-speaking environment.</p>
 <p>Ireland has a distinctive cultural identity reflected in its music, literature, history, sporting traditions and community activities. Students can explore urban centres, historical landmarks, natural landscapes and cultural events alongside their academic commitments.</p>
 <p>Irish academic culture generally encourages independent learning, critical thinking, classroom participation, collaborative assignments and effective communication. Students are expected to take responsibility for managing their academic schedules, coursework and personal commitments.</p>
 <p>Living independently also requires students to manage accommodation, transportation, food, personal finances and other everyday responsibilities.</p>
 <p>Although the English-speaking environment may help reduce language-related challenges, adapting to different social customs, teaching methods, weather conditions and living expenses remains an important part of the international student experience.</p>
-<h2>Important Limitations and Considerations</h2>
+</details>
+<details class="guide-panel"><summary>Important Limitations and Considerations</summary>
 <p>While Ireland offers several academic, research and industry-related advantages, prospective Indian students should carefully evaluate the following factors before making a decision:</p>
 <ul>
 <li><strong>Tuition fees:</strong> Ireland should not automatically be considered a low-cost study destination. Tuition fees vary considerably depending on the institution, programme, academic level and field of study.</li>
@@ -131,21 +148,23 @@
 <li><strong>Career expectations:</strong> Completing a degree in Ireland does not guarantee employment, employer sponsorship or long-term residence. Professional opportunities depend on individual qualifications, skills, experience, employer requirements and market conditions.</li>
 </ul>
 <p>Students should prepare a realistic financial plan covering the entire duration of their studies and verify current admission, tuition, visa and regulatory requirements through official sources before making financial or academic commitments.</p>
-<h2>Climate</h2>
+</details>
+<details class="guide-panel"><summary>Climate</summary>
 <p>Ireland has a temperate maritime climate characterised by relatively mild temperatures, frequent rainfall, windy conditions and changeable weather throughout the year.</p>
 <p>Compared with many regions of India, Ireland generally experiences cooler temperatures and wetter weather, which may require some adjustment for international students.</p>
 <table style="width:100%;text-align:left"><caption>Ireland’s seasons</caption><thead><tr><th scope="col">Season</th><th scope="col">Period</th><th scope="col">General weather conditions</th></tr></thead><tbody><tr><th scope="row">Spring</th><td>March–May</td><td>Cool to mild temperatures, occasional sunshine and frequent showers</td></tr><tr><th scope="row">Summer</th><td>June–August</td><td>Generally mild weather, longer daylight hours and occasional rainfall</td></tr><tr><th scope="row">Autumn</th><td>September–November</td><td>Cooler temperatures, increasing rainfall and windy conditions</td></tr><tr><th scope="row">Winter</th><td>December–February</td><td>Cold, damp and windy weather with shorter daylight hours</td></tr></tbody></table>
 <p>Weather conditions vary depending on location and season. Rainfall and sudden weather changes are common throughout the year.</p>
 <p>Indian students should prepare for Ireland’s climate by budgeting for warm clothing, waterproof jackets, suitable footwear and other seasonal necessities. Accommodation with adequate heating and convenient access to campus or public transport can also contribute to a more comfortable student experience.</p>
-</article></section>
-<section><div class="container" style="max-width:78ch"><h3>Why Ireland Is Relevant for Indian Students</h3>
+</details>
+<details class="guide-panel"><summary>Why Ireland Is Relevant for Indian Students</summary>
 <p>Ireland can be a suitable destination for Indian students seeking English-taught higher education, research opportunities, practical learning and international academic exposure within a European environment.</p>
 <p>Its academic strengths and industry connections are particularly relevant for students pursuing information technology, computer science, engineering, business, finance, pharmaceuticals, biotechnology and life sciences.</p>
 <p>The English-speaking academic environment may also help Indian students transition into an international education system without the immediate requirement to learn an additional European language.</p>
 <p>However, a successful study experience requires careful programme selection, academic preparedness, realistic financial planning, early accommodation arrangements and adaptability to a different cultural and academic environment.</p>
 <p>Students should evaluate Ireland based on their individual academic interests, financial circumstances, professional objectives and personal preferences rather than relying solely on promotional claims about employment or immigration opportunities.</p>
+</details>
 <a class="btn btn-outline" href="contact.html">Book a free counselling session</a>
-</div></section></main>
+</article></section></main>
 <footer>
   <div class="container">
     <div class="footer-grid">
