@@ -574,3 +574,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   outline: 3px solid var(--sky-500);
   outline-offset: 2px;
 }
+
+.destination-nav { position: relative; }
+.destination-nav summary { padding: 6px 2px; cursor: pointer; }
+.destination-links { position: absolute; z-index: 5; min-width: 12rem; padding: .5rem; background: var(--white); color: var(--navy-800); border: 1px solid var(--line); border-radius: .5rem; }
+.destination-links a { display: block; padding: .5rem .75rem; }
+.guide-overview h2 { font-size: 1.1rem; color: inherit; }
+@media (max-width: 640px) {
+  .destination-links { position: static; text-align: center; }
+}

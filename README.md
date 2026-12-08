@@ -57,3 +57,5 @@ Use “Why study in [country]?” as the page heading. Explain the destination�
 9. Climate
 
 Support country-specific claims with official sources. Avoid unsupported claims about rankings, employment outcomes or immigration benefits.
+
+Display the Overview as visible page content on every country guide. Use collapsed disclosure panels for the remaining sections. Link each published country guide from the Study Destinations navigation dropdown alongside the full destination directory.
