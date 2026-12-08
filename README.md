@@ -41,3 +41,19 @@ You can also test the site locally before uploading by opening `index.html` dire
 - Type: Nunito Sans for headlines, DM Sans for navigation, buttons and card titles, Noto Sans for body copy.
 - The hero's flight path animates once on page load and respects `prefers-reduced-motion`.
 - The site is responsive down to small phone widths, with a collapsible menu under 640px.
+
+## Country destination pages
+
+Use “Why study in [country]?” as the page heading. Explain the destination’s relevance for Indian students and cover these topics in order:
+
+1. Academic Reputation and Programme Strengths
+2. Research and Innovation Opportunities
+3. International Student Community
+4. English-Taught Programme Availability
+5. Career-Relevant Industries
+6. Student Support and Campus Facilities
+7. Cultural and Lifestyle Considerations
+8. Important Limitations and Considerations
+9. Climate
+
+Support country-specific claims with official sources. Avoid unsupported claims about rankings, employment outcomes or immigration benefits.
