@@ -39,7 +39,7 @@ You can also test the site locally before uploading by opening `index.html` dire
 
 - Colors: navy (`#0b2545`), a sky-blue gradient (`#2e8fd9` to `#6fd0ea`) echoing the flight path in the logo, and gold (`#f2a71b`) from the graduation cap tassel.
 - Type: Nunito Sans for headlines, DM Sans for navigation, buttons and card titles, Noto Sans for body copy.
-- The hero's flight path animates once on page load and respects `prefers-reduced-motion`.
+- The homepage banner features students and destination landmarks.
 - The site is responsive down to small phone widths, with a collapsible menu under 640px.
 
 ## Country destination pages
@@ -58,4 +58,4 @@ Use “Why study in [country]?” as the page heading. Explain the destination�
 
 Support country-specific claims with official sources. Avoid unsupported claims about rankings, employment outcomes or immigration benefits.
 
-Display the Overview as visible page content on every country guide. Use collapsed disclosure panels for the remaining sections. Link each published country guide from the Study Destinations navigation dropdown alongside the full destination directory.
+Display the Overview as visible page content on every country guide. Use collapsed disclosure panels for the remaining sections. Link Study Destinations directly to the directory. Group country guides under expandable regions in the directory.

@@ -575,11 +575,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   outline-offset: 2px;
 }
 
-.destination-nav { position: relative; }
-.destination-nav summary { padding: 6px 2px; cursor: pointer; }
-.destination-links { position: absolute; z-index: 5; min-width: 12rem; padding: .5rem; background: var(--white); color: var(--navy-800); border: 1px solid var(--line); border-radius: .5rem; }
-.destination-links a { display: block; padding: .5rem .75rem; }
+
 .guide-overview h2 { font-size: 1.1rem; color: inherit; }
-@media (max-width: 640px) {
-  .destination-links { position: static; text-align: center; }
+.hero {
+  background: linear-gradient(90deg, #0b203e 2%, rgba(11,32,62,.95) 29%, transparent 58%),
+              #0b203e url("../img/study-banner.webp") right bottom / auto 100% no-repeat;
+}
+.hero .container { grid-template-columns: minmax(0, 44%) 1fr; }
+.region-head { cursor: pointer; align-items: center; font-size: 1.45rem; }
+.region-head::after { content: "+"; }
+.region-block[open] > .region-head::after { content: "−"; }
+@media (max-width: 900px) {
+  .hero { background: #0b203e; padding-bottom: 0; }
+  .hero .container { display: block; }
+  .hero::after {
+    content: "";
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-top: 1.5rem;
+    background: url("../img/study-banner.webp") center / cover no-repeat;
+  }
 }
